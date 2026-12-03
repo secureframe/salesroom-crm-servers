@@ -122,7 +122,7 @@ GET /api/accounts
       "tech_stack": ["AWS", "Snowflake", "Kubernetes", "Terraform", "Jira"],
       "recent_news": "Opened new autonomous assembly facility in Austin, TX in Q1 2026",
       "icp_fit_score": 84,
-      "created_at": "2025-11-20T09:00:00Z"
+      "created_at": "2026-07-24T09:00:00Z"
     }
   ]
 }
@@ -166,7 +166,7 @@ GET /api/contacts/:id
   "seniority": "VP",
   "phone": "+1-313-555-0142",
   "linkedin_url": "https://linkedin.com/in/davidpark",
-  "last_activity_date": "2026-03-28T16:45:00Z",
+  "last_activity_date": "2026-11-29T16:45:00Z",
   "engagement_score": 85,
   "is_primary": true
 }
@@ -205,12 +205,12 @@ GET /api/opportunities/:id
   "stage": "Proposal",
   "amount": 380000,
   "currency": "USD",
-  "close_date": "2026-05-15",
+  "close_date": "2027-01-16",
   "type": "New Business",
   "owner": "Sarah Chen",
   "products": ["Platform Core", "Analytics Module", "API Access"],
-  "next_step": "Send revised pricing proposal by April 4",
-  "created_at": "2025-12-10T08:00:00Z",
+  "next_step": "Send revised pricing proposal by Dec 6th",
+  "created_at": "2026-08-13T08:00:00Z",
   "days_in_stage": 45,
   "competitors": ["Dataloop", "Acme Platform"]
 }
